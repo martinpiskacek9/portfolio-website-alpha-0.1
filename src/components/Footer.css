@@ -1,0 +1,30 @@
+.footer {
+    width: 100%;
+    padding: 3rem 6rem;
+    text-align: center;
+    background-color: black;
+    color: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.socials {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.socials a {
+    border: 1px solid white;
+    padding: .5rem;
+    border-radius: 100px;
+    color: black;
+    font-size: 2rem;
+    background-color: #f8f9fa;
+}
+
+.socials a:hover {
+    background-color: #ced4da;
+}

@@ -1,0 +1,39 @@
+.portfolio {
+    flex-wrap: wrap;
+    width: 100%;
+    min-height: 100vh;
+    padding: 6rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6rem;
+}
+
+.portfolio-heading {
+    font-size: 2rem;
+    color: #f8f9fa;
+    font-weight: 500;
+    transition: .3s;
+
+}
+
+.portfolio-buttons {
+    display: flex;
+    gap: 3rem;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 1000px){
+    .portfolio-heading {
+        font-size: 1.5rem;
+        transition: .3s;
+    }
+
+    .portfolio {
+        padding: 6rem 1rem;
+    }
+}
+

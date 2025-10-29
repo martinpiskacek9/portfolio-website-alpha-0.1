@@ -1,0 +1,67 @@
+    .gallery-background {
+    height: 60vh;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gallery-heading {
+    font-size: 3.5rem;
+    font-style: italic;
+    color: #f8f9fa;
+    transition: .3s;
+}
+
+.gallery-container {
+    display:flex;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.gallery-column {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.img-wrapper {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.img-wrapper::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: black;
+    opacity: 1;
+    transition: 3s;
+    pointer-events: none;
+}
+
+.img-wrapper img:hover {
+    background-color: black;
+    cursor: pointer;
+}
+
+.img-wrapper img {
+    width: 100%;
+    display: block;
+    height: auto;
+    transition: .75s;
+}
+
+.img-wrapper.show::before {
+    opacity: 0;
+}
+
+@media (max-width: 1000px){
+    .gallery-heading {
+        font-size: 2rem;
+        transition: .3s;
+    }
+}
